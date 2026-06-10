@@ -1,0 +1,2 @@
+requests>=2.25
+pyyaml>=6.0

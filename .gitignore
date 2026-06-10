@@ -1,0 +1,24 @@
+# API keys — never commit
+keys.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# Output audio files
+*.mp3
+*.wav
+*.ogg
+*.flac
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
